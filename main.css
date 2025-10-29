@@ -1,0 +1,57 @@
+
+.me{
+     
+    display: flex;
+    justify-content: center;
+   
+}
+.flex{
+    display: flex ;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    
+    margin: 10px;
+    
+}
+.img{
+    border-radius: 50px;
+    
+
+}
+.none{
+    width: 90px;
+    display: flex;
+    flex-direction: column;
+    margin-right: auto;
+}
+.lol{
+    width: 290px;
+    
+}
+.in{
+    
+
+}
+.to{
+     font-size: 8.5px;
+
+}
+.polo{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.like{
+    display: flex;
+    
+    
+}
+.li{
+    margin-right: 180px;
+}
+.ul{
+    margin-right: 70px;
+}
